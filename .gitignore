@@ -1,0 +1,32 @@
+# Hyperband tuner results (large, reproducible by re-running the notebook)
+tuner_results_*/
+tuner_results_randomsearch/
+
+# Original unorganised files (kept locally, superseded by project1_mlp/ and project2_lstm/)
+AIA_Project1.pdf
+AIA_Project2.pdf
+P1_AIA2024_103813_123177new.ipynb
+P2_AIA2024_103813_123177/
+
+# Generated data file (reproduced by running generate_data.py)
+data/muscle_noise_hankel.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# MATLAB
+*.asv

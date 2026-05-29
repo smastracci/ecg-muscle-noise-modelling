@@ -1,0 +1,5 @@
+mam 2 360 650000
+mam.mat 16+192 200/mV 12 0 -18 10269 0 noise1
+mam.mat 16+192 200/mV 12 0 3 7630 0 noise2
+#Creator: wfdb2mat
+#Source: record nstdb/ma
